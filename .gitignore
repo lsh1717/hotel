@@ -1,0 +1,31 @@
+# mac / IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
+
+# Node/Vite(frontend)
+node_modules/
+dist/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+
+# Spring Boot(backend)
+target/
+*.log
+*.tmp
+*.swp
+*.class
+
+# Spring config(로컬 비밀값 커밋 금지)
+backend/src/main/resources/application*.yml
+backend/src/main/resources/application*.yaml
+backend/src/main/resources/application*.properties
+!backend/src/main/resources/application-example.yml
+
+# build artifacts
+*.jar
+*.war
